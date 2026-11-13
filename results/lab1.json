@@ -1,0 +1,121 @@
+{
+  "lab": 1,
+  "algorithm": "KNN",
+  "clf": {
+    "sklearn_baseline": {
+      "accuracy": 0.68,
+      "precision": 0.4473684210526316,
+      "recall": 0.2833333333333333,
+      "f1": 0.3469387755102041,
+      "roc_auc": 0.5917261904761906,
+      "fit_time_s": 0.006681292004941497,
+      "predict_time_s": 0.024159458000212908
+    },
+    "sklearn_improved": {
+      "accuracy": 0.675,
+      "precision": 0.45901639344262296,
+      "recall": 0.4666666666666667,
+      "f1": 0.4628099173553719,
+      "roc_auc": 0.6154761904761905,
+      "fit_time_s": 0.008982082996226382,
+      "predict_time_s": 0.015644375002011657
+    },
+    "accepted": [
+      "prep: scale",
+      "prep: log",
+      "prep: fe",
+      "model: weights='distance'",
+      "model: p=1 (манхэттен)"
+    ],
+    "best_params": {
+      "n_neighbors": 1,
+      "p": 1,
+      "weights": "uniform"
+    },
+    "cv_best": 0.5055742304286454,
+    "improved_cfg": {
+      "prep": {
+        "scale": true,
+        "log": true,
+        "fe": true
+      },
+      "model": {
+        "weights": "uniform",
+        "p": 1,
+        "n_neighbors": 1
+      }
+    },
+    "own_baseline": {
+      "accuracy": 0.68,
+      "precision": 0.4473684210526316,
+      "recall": 0.2833333333333333,
+      "f1": 0.3469387755102041,
+      "roc_auc": 0.5917261904761906,
+      "fit_time_s": 0.006821540999226272,
+      "predict_time_s": 0.0039679160036030225
+    },
+    "own_improved": {
+      "accuracy": 0.675,
+      "precision": 0.45901639344262296,
+      "recall": 0.4666666666666667,
+      "f1": 0.4628099173553719,
+      "roc_auc": 0.6154761904761905,
+      "fit_time_s": 0.007168625001213513,
+      "predict_time_s": 0.036055249998753425
+    }
+  },
+  "reg": {
+    "sklearn_baseline": {
+      "mae": 2.3305331599479846,
+      "rmse": 2.854050574430037,
+      "r2": 0.1778516237376604,
+      "fit_time_s": 0.008941166997828986,
+      "predict_time_s": 0.013310707996424753
+    },
+    "sklearn_improved": {
+      "mae": 1.455814745421265,
+      "rmse": 1.963662883042954,
+      "r2": 0.6108108390366822,
+      "fit_time_s": 0.013021874998230487,
+      "predict_time_s": 0.03415441700053634
+    },
+    "accepted": [
+      "prep: scale",
+      "prep: station_ohe",
+      "model: weights='distance'",
+      "model: p=1 (манхэттен)",
+      "model: k=15"
+    ],
+    "best_params": {
+      "n_neighbors": 11,
+      "p": 1,
+      "weights": "distance"
+    },
+    "cv_best": -1.8340725992985893,
+    "improved_cfg": {
+      "prep": {
+        "scale": true,
+        "station_ohe": true
+      },
+      "model": {
+        "weights": "distance",
+        "p": 1,
+        "n_neighbors": 11
+      }
+    },
+    "own_baseline": {
+      "mae": 2.3305331599479846,
+      "rmse": 2.8540505744300364,
+      "r2": 0.1778516237376605,
+      "fit_time_s": 0.009368125000037253,
+      "predict_time_s": 0.056082167000568006
+    },
+    "own_improved": {
+      "mae": 1.4558147454212653,
+      "rmse": 1.963662883042954,
+      "r2": 0.6108108390366822,
+      "fit_time_s": 0.011589542002184317,
+      "predict_time_s": 0.7125642500031972
+    }
+  }
+}

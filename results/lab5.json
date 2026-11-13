@@ -1,0 +1,116 @@
+{
+  "lab": 5,
+  "algorithm": "Градиентный бустинг",
+  "clf": {
+    "sklearn_baseline": {
+      "accuracy": 0.795,
+      "precision": 0.6938775510204082,
+      "recall": 0.5666666666666667,
+      "f1": 0.6238532110091743,
+      "roc_auc": 0.7888095238095238,
+      "fit_time_s": 0.09571149999828776,
+      "predict_time_s": 0.003898208000464365
+    },
+    "sklearn_improved": {
+      "accuracy": 0.8,
+      "precision": 0.717391304347826,
+      "recall": 0.55,
+      "f1": 0.6226415094339622,
+      "roc_auc": 0.7836904761904762,
+      "fit_time_s": 0.4873627090055379,
+      "predict_time_s": 0.0040389999994658865
+    },
+    "accepted": [
+      "prep: log",
+      "prep: fe",
+      "model: lr=0.05, 300 деревьев",
+      "model: subsample=0.8"
+    ],
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "n_estimators": 500,
+      "subsample": 0.8
+    },
+    "cv_best": 0.5657749075744269,
+    "improved_cfg": {
+      "prep": {
+        "log": true,
+        "fe": true
+      },
+      "model": {
+        "learning_rate": 0.05,
+        "n_estimators": 500,
+        "subsample": 0.8,
+        "max_depth": 3
+      }
+    },
+    "own_baseline": {
+      "accuracy": 0.795,
+      "precision": 0.6938775510204082,
+      "recall": 0.5666666666666667,
+      "f1": 0.6238532110091743,
+      "roc_auc": 0.7839285714285714,
+      "fit_time_s": 0.7385105830035172,
+      "predict_time_s": 0.00473470900033135
+    },
+    "own_improved": {
+      "accuracy": 0.795,
+      "precision": 0.6938775510204082,
+      "recall": 0.5666666666666667,
+      "f1": 0.6238532110091743,
+      "roc_auc": 0.7936904761904762,
+      "fit_time_s": 3.7149438330015983,
+      "predict_time_s": 0.012882957998954225
+    }
+  },
+  "reg": {
+    "sklearn_baseline": {
+      "mae": 1.3368366097403286,
+      "rmse": 1.804550511722322,
+      "r2": 0.6713262952077064,
+      "fit_time_s": 1.4726927090014215,
+      "predict_time_s": 0.002177750000555534
+    },
+    "sklearn_improved": {
+      "mae": 1.358698865042012,
+      "rmse": 1.8218630989365607,
+      "r2": 0.664989550885311,
+      "fit_time_s": 3.9114665829984006,
+      "predict_time_s": 0.003745833004359156
+    },
+    "accepted": [
+      "model: subsample=0.8"
+    ],
+    "best_params": {
+      "learning_rate": 0.02,
+      "max_depth": 2,
+      "n_estimators": 500,
+      "subsample": 0.8
+    },
+    "cv_best": -1.5673795733799178,
+    "improved_cfg": {
+      "prep": {},
+      "model": {
+        "subsample": 0.8,
+        "learning_rate": 0.02,
+        "max_depth": 2,
+        "n_estimators": 500
+      }
+    },
+    "own_baseline": {
+      "mae": 1.3365713998570266,
+      "rmse": 1.8042696648557064,
+      "r2": 0.6714285919254133,
+      "fit_time_s": 1.8670971250030561,
+      "predict_time_s": 0.0067413750002742745
+    },
+    "own_improved": {
+      "mae": 1.3592239912732238,
+      "rmse": 1.8182144215596852,
+      "r2": 0.6663300698753682,
+      "fit_time_s": 5.723086833000707,
+      "predict_time_s": 0.019546292001905385
+    }
+  }
+}
